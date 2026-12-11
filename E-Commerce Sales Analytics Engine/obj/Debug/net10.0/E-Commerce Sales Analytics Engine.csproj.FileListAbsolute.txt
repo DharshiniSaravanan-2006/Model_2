@@ -1,0 +1,15 @@
+D:\DotNetTraining\E-Commerce Sales Analytics Engine\bin\Debug\net10.0\E-Commerce Sales Analytics Engine.exe
+D:\DotNetTraining\E-Commerce Sales Analytics Engine\bin\Debug\net10.0\E-Commerce Sales Analytics Engine.deps.json
+D:\DotNetTraining\E-Commerce Sales Analytics Engine\bin\Debug\net10.0\E-Commerce Sales Analytics Engine.runtimeconfig.json
+D:\DotNetTraining\E-Commerce Sales Analytics Engine\bin\Debug\net10.0\E-Commerce Sales Analytics Engine.dll
+D:\DotNetTraining\E-Commerce Sales Analytics Engine\bin\Debug\net10.0\E-Commerce Sales Analytics Engine.pdb
+D:\DotNetTraining\E-Commerce Sales Analytics Engine\obj\Debug\net10.0\E-Commerce Sales Analytics Engine.GeneratedMSBuildEditorConfig.editorconfig
+D:\DotNetTraining\E-Commerce Sales Analytics Engine\obj\Debug\net10.0\E-Commerce Sales Analytics Engine.AssemblyInfoInputs.cache
+D:\DotNetTraining\E-Commerce Sales Analytics Engine\obj\Debug\net10.0\E-Commerce Sales Analytics Engine.AssemblyInfo.cs
+D:\DotNetTraining\E-Commerce Sales Analytics Engine\obj\Debug\net10.0\E-Commerce Sales Analytics Engine.csproj.CoreCompileInputs.cache
+D:\DotNetTraining\E-Commerce Sales Analytics Engine\obj\Debug\net10.0\E-Commerce Sales Analytics Engine.dll
+D:\DotNetTraining\E-Commerce Sales Analytics Engine\obj\Debug\net10.0\refint\E-Commerce Sales Analytics Engine.dll
+D:\DotNetTraining\E-Commerce Sales Analytics Engine\obj\Debug\net10.0\E-Commerce Sales Analytics Engine.pdb
+D:\DotNetTraining\E-Commerce Sales Analytics Engine\obj\Debug\net10.0\E-Commerce Sales Analytics Engine.genruntimeconfig.cache
+D:\DotNetTraining\E-Commerce Sales Analytics Engine\obj\Debug\net10.0\ref\E-Commerce Sales Analytics Engine.dll
+D:\DotNetTraining\E-Commerce Sales Analytics Engine\obj\Debug\net10.0\E-Commer.CCE39461.Up2Date
